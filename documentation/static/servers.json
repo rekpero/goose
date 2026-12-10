@@ -648,6 +648,18 @@
     "environmentVariables": []
   },
   {
+    "id": "spheron",
+    "name": "Spheron",
+    "description": "Find GPU offers, launch and manage GPU VMs, and run commands and jobs on them",
+    "url": "https://connect.spheron.ai/mcp",
+    "link": "https://github.com/spheronai/spheron-mcp",
+    "installation_notes": "Hosted remote server. Sign in with your Spheron account via OAuth on first connect and choose a spend limit for the connection.",
+    "is_builtin": false,
+    "endorsed": false,
+    "environmentVariables": [],
+    "type": "streamable-http"
+  },
+  {
     "id": "square-mcp",
     "name": "Square",
     "description": "Square API for payments and business management",
